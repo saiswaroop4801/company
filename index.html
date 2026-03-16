@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lokesh Enterprises</title>
+
+<style>
+
+#images{
+    display:flex;        
+    gap:20px;
+}
+body{
+  overflow-x: hidden;
+}
+
+#container{
+  width: 100%;
+  overflow: hidden;
+}
+
+
+
+
+</style>
+
+</head>
+
+<body>
+
+<h1 style="box-shadow:6px 6px 8px rgba(0,0,0,0.3); padding-left:600px; padding-top:20px; padding-bottom:20px; color:#c75a2b; margin-top:50px;">
+Lokesh Enterprises
+</h1>
+
+<div>
+
+<img src="https://img.freepik.com/premium-photo/amazing-business-wallpaper-4k-background_839182-1650.jpg?w=2000"
+width="1000" height="700">
+
+<div style="position:absolute; top:400px; left:100px; color:white; font-size:30px; font-weight:bold;">
+<p>
+<span style="font-size:40px;">Lokesh Enterprises</span><br><br>
+Digital Transformation<br><br>
+<span style="color:green">The key future ready</span><br><br>
+Business
+</p>
+
+</div>
+</div>
+
+<br><br>
+
+
+<div id="images">
+
+<img src="https://thumbs.dreamstime.com/z/sme-small-medium-sized-enterprises-wood-letters-definition-wood-background-97815403.jpg" width="400" height="400">
+
+<img src="https://akm-img-a-in.tosshub.com/businesstoday/images/story/202302/1600x960_1598131-adani-group-sixteen_nine.jpg?size=948:533" width="400" height="400">
+
+<img src="https://www.shutterstock.com/shutterstock/photos/2262448977/display_1500/stock-vector-modern-enterprise-logo-with-letter-e-concept-in-gradient-2262448977.jpg" width="400" height="400">
+
+<img src="https://okcredit-blog-images-prod.storage.googleapis.com/2020/12/sme2.jpg" width="400" height="400">
+
+<img src="https://www.hpe.com/content/dam/hpe/newsroom/2022/02/image-norend/hewlett-packard-enterprise-extends-leadership-in-enterprise-connectivity-with-private-5g-offering2.jpg" width="400" height="400">
+
+</div>
+
+<script>
+
+let pos = 0;
+let image=document.getElementById("images");
+image.innerHTML += images.innerHTML;
+
+function move(){
+    pos += 2;
+    if(pos >= image.scrollWidth/2){
+        pos = 0;
+    }
+     document.getElementById("images").style.transform =
+  "translateX(-"+pos+"px)";
+}
+
+setInterval(move,10);
+
+
+
+
+</script>
+
+</body>
+</html>
